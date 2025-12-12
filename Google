@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <title>Моят сайт</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f4f4f4; }
+    header { background:#0059ff; color:white; padding:20px; text-align:center; }
+    iframe { width:100%; height:calc(100vh - 80px); border:none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Моят уебсайт</h1>
+  <p>Съдържанието се редактира чрез Google Docs</p>
+</header>
+
+<iframe
+  src="https://docs.google.com/document/d/e/https://docs.google.com/document/d/1cyP5-sRn6kSB-n_ddsWQSnYsVruvpd7-4sSdyrocse4/edit?usp=sharing/pub">
+</iframe>
+
+</body>
+</html>
